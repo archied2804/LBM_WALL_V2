@@ -1,5 +1,5 @@
 [project]
-name = "lbm-walls"
+name = "lbm-wall-v2"
 version = "0.1.0"
 description = "Learned wall treatments for LBM: OpenLB validation cases and post-processing"
 readme = "README.md"
