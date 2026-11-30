@@ -1,0 +1,13 @@
+[project]
+name = "lbm-walls"
+version = "0.1.0"
+description = "Learned wall treatments for LBM: OpenLB validation cases and post-processing"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pyvista",
+    "scipy",
+]
